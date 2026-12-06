@@ -1,0 +1,34 @@
+
+# Dataset
+data/
+dataset/
+GTZAN/
+
+# Audio files
+*.wav
+*.mp3
+
+# Temporary files
+temp_audio/
+test/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Alternative trained model
+Trained_model1.keras
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
